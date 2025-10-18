@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Title-->
+    <title>Pixeltech</title>
+    <!--Css Link-->
+    <link rel="stylesheet" href="Home.css">
+    <!--Favicon Link-->
+    <link rel="icon" type="image/x-icon" href="Logo.gif">
+    <!--Boxicon Link-->
+    <link href='https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css' rel='stylesheet'>
+    <!--FontAwesome Link-->
+    <script src="https://kit.fontawesome.com/8f4dd639f5.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <!-- Nav -->
+        <div class="nav container">
+            <a href="Home.html" class="logo">Pixeltech</a>
+            <div class="navbar">
+                <a href="Home.html">Home</a>
+                <a href="About.html">About</a>
+                <div class="dropdown">
+                  <button class="dropbtn">Products
+                  </button>
+                  <div class="dropdown-content">
+                    <a href="Laptops.html">Laptops</a>
+                    <a href="Watches.html">Watches</a>
+                    <a href="Cellphones.html">Cellphones</a>
+                  </div>
+                </div>
+                <a href="Contact.html">Contact</a>
+                <div class="dropdown">
+                    <button class="dropbtn">Login
+                    </button>
+                    <div class="dropdown-content">
+                      <a href="Admin.html" target="_blank">Admin</a>
+                      <a href="User.html" target="_blank">User</a>
+                    </div>
+                  </div>
+              </div>
+            <!-- Cart-Icon -->
+            <i class='bx bx-shopping-bag' id="cart-icon"></i>
+            <!-- Cart -->
+            <div class="cart">
+                <h2 class="cart-title">Your Cart</h2>
+                <!-- Content -->
+                <div class="cart-content">
+
+                </div>
+                <!-- Total -->
+                <div class="total">
+                    <div class="total-title">Total</div>
+                    <div class="total-price">$0</div>
+                </div>
+                <!-- Buy Button -->
+                <button type="button" class="btn-buy">Buy Now</button>
+                <!-- Cart Close -->
+                <i class='bx bx-x' id="close-cart"></i>
+            </div>
+        </div>
+    </header>
+
+        <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Tech Made Simple.</h1>
+            <p>Discover the latest gadgets at unbeatable prices — from smartwatches to laptops and everything in between.</p>
+            <a href="Laptops.html" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories container">
+        <h2 class="section-title">Explore Our Categories</h2>
+        <div class="category-grid">
+            <div class="category-card">
+                <img src="Laptops/1.jpg" alt="Laptops">
+                <h3>Laptops</h3>
+                <p>High-performance laptops designed for work, play, and everything in between.</p>
+                <a href="Laptops.html" class="btn-small">View More</a>
+            </div>
+            <div class="category-card">
+                <img src="Watches/Samsung Galaxy Watch 4 - Alt1.jpg" alt="Watches">
+                <h3>Smart Watches</h3>
+                <p>Stay connected and stylish with our range of premium smartwatches.</p>
+                <a href="Watches.html" class="btn-small">View More</a>
+            </div>
+            <div class="category-card">
+                <img src="Cellphones/iphone_15_plus_black.jpg" alt="Cellphones">
+                <h3>Cellphones</h3>
+                <p>Experience innovation and performance with the latest smartphones.</p>
+                <a href="Cellphones.html" class="btn-small">View More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured container">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="Laptops/6.jpg" alt="MacBook Pro">
+                <h3>MacBook Pro 2024</h3>
+                <p>R25000</p>
+            </div>
+            <div class="product-card">
+                <img src="Watches/Samsung Galaxy Watch 5 - Alt1.png" alt="Samsung Watch">
+                <h3>Samsung Galaxy Watch 6</h3>
+                <p>R12000</p>
+            </div>
+            <div class="product-card">
+                <img src="Cellphones/iphone_15.jpg" alt="iPhone 15">
+                <h3>iPhone 15</h3>
+                <p>$999</p>
+            </div>
+        </div>
+    </section>
+
+    <!--Footer-->
+    <div class="footer">
+        <div class="col-1">
+            <h3>USEFUL LINKS</h3>
+            <a href="Home.html">Home</a>
+            <a href="About.html">About</a>
+            <a href="#">Products</a>
+            <a href="Contact.html">Contact</a>
+            <a href="#">Log in</a>
+        </div>
+        <div class="col-2">
+            <h3>NEWSLETTER</h3>
+            <form>
+                <input type="email" placeholder="Your Email Address" required>
+                <br>
+                <button type="submit">SUBSCRIBE NOW</button>
+            </form>
+        </div>
+        <div class="col-3">
+            <h3>CONTACT</h3>
+            <p>3461, Therese Ramp, South Africa<br>Alaska 7729</p>
+            <div class="social-icons">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
